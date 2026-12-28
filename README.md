@@ -4,6 +4,11 @@ A small desktop program that asks one question: how long must you watch a planet
 
 It simulates a 2D orbit, adds random noise to the positions, fits both laws by least squares and reports the record length from which p = 2 is clearly preferred in every trial.
 
+## Download
+
+- [Download Orbit_Law_Test.exe](https://github.com/polarvapourer/Object-Law-Test/releases/download/v1.0.0/Orbit_Law_Test.exe)
+- [View the latest release](https://github.com/polarvapourer/Object-Law-Test/releases/latest)
+
 ## Setup
 
 Requires Python 3.15 on Windows.
@@ -47,4 +52,4 @@ Chen, Y., Xu, Z., Liu, Y.-X. and Li, J. (2026). Digital Tycho: benchmarking scie
 
 ## License
 
-MIT. See the LICENSE file.
+MIT. See the [LICENSE](https://github.com/polarvapourer/Object-Law-Test/blob/main/LICENSE).
