@@ -48,7 +48,7 @@ The program appears at `dist\OrbitLawTest.exe`. Ready-made builds are on the Rel
 
 ## Reference
 
-Chen, Y., Xu, Z., Liu, Y.-X. and Li, J. (2026). Digital Tycho: benchmarking scientific discovery by AI through active telescope observations. arXiv:2612.40894 (preprint, not peer reviewed). https://arxiv.org/abs/2612.40894
+Chen, Y., Xu, Z., Liu, Y.-X. and Li, J. (2026). Digital tycho: Benchmarking scientific discovery by AI through active telescope observations. arXiv. Available at: https://arxiv.org/abs/2612.40894v1 .
 
 ## License
 
