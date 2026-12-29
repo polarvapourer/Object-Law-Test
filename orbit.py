@@ -29,13 +29,14 @@ STEPS_PER_SAMPLE = 10
 
 
 # This function moves the planet forward in time and records where it was.
-def simulate(p, start, strength, orbits):
+def simulate(p, start, strength, orbits,
+             samples=SAMPLES_PER_ORBIT, steps=STEPS_PER_SAMPLE):
     # Return an array with one (x, y) row for every photograph.
     # Unpack the four starting numbers into four names.
     x, y, vx, vy = (float(value) for value in start)
     strength = float(strength)
     # The length of one small step in time.
-    step = PERIOD / (SAMPLES_PER_ORBIT * STEPS_PER_SAMPLE)
+    step = PERIOD / (samples * steps)
     # The pull per unit of x or y is strength / distance^(p + 1).
     # Using the squared distance saves taking a square root, so we halve the power.
     power = -(p + 1.0) / 2.0
@@ -45,9 +46,9 @@ def simulate(p, start, strength, orbits):
     points = []
 
     # Repeat for every photograph we want.
-    for _ in range(int(orbits * SAMPLES_PER_ORBIT)):
+    for _ in range(int(orbits * samples)):
         # Take the small steps that lead up to the next photograph.
-        for _ in range(STEPS_PER_SAMPLE):
+        for _ in range(steps):
             # "Leapfrog" method: push the speed half a step towards the star,
             vx -= 0.5 * step * pull * x
             vy -= 0.5 * step * pull * y

@@ -18,6 +18,7 @@ import tkinter as tk
 from tkinter import ttk
 
 # Our own files.
+import explore
 import fit
 
 # The largest settings allowed, so a typo cannot start an hours-long run.
@@ -95,6 +96,10 @@ class App:
         # The button that starts the experiment.
         self.button = ttk.Button(frame, text="Run experiment", command=self.start)
         self.button.grid(row=4, column=0, sticky="w", pady=(8, 0))
+        # A second button opens the eccentricity explorer in its own window.
+        ttk.Button(frame, text="Explore orbit shape...",
+                   command=lambda: explore.Explorer(self.root)).grid(
+                       row=4, column=1, sticky="w", pady=(8, 0))
 
         # A line of friendly status text and the headline answer.
         self.status = ttk.Label(self.root, text="Press Run experiment.", padding=(12, 0))
